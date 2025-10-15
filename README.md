@@ -2,8 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/Framework-PyTorch-red)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/REPO_OWNER/REPO_NAME)
 
 AFRE dynamically adapts precision, resolution, and frame interval to maximize throughput while keeping accuracy high for medical imaging workloads (e.g., CT frames). It logs per-frame metrics and provides analytics and plots.
 
